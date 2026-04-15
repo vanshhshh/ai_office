@@ -1,0 +1,3 @@
+module.exports=[11694,a=>{"use strict";var b=a.i(2537),c=a.i(90402),d=a.i(97501),e=a.i(58577);async function f(){let a=await (0,e.loadAgentsForGroup)("revenue");return(0,b.jsxs)("div",{className:"space-y-4 pb-8",children:[(0,b.jsx)(d.PageTitle,{title:"Revenue and Sales Engine",subtitle:"Lead generation, outreach, and pipeline conversion execution."}),(0,b.jsx)(c.AgentGroupPanel,{title:"Revenue",subtitle:"Lead generation, outreach, and pipeline conversion execution.",agents:a})]})}a.s(["default",()=>f,"metadata",0,{title:"Revenue Agents"}])}];
+
+//# sourceMappingURL=apps_frontend_app_control-plane_agents_revenue_page_tsx_c6146040._.js.map

@@ -1,0 +1,3 @@
+module.exports=[83930,a=>{"use strict";var b=a.i(2537),c=a.i(19190),d=a.i(50617);let e=c.forwardRef(({className:a,...c},e)=>(0,b.jsx)("div",{ref:e,className:(0,d.cn)("animate-pulse rounded-md bg-[hsl(var(--secondary))/0.6]",a),...c}));e.displayName="Skeleton",a.s(["Skeleton",()=>e])},95718,a=>{"use strict";var b=a.i(2537),c=a.i(83930);function d(){return(0,b.jsxs)("main",{className:"control-shell space-y-4 py-6",children:[(0,b.jsx)(c.Skeleton,{className:"h-10 w-64"}),(0,b.jsx)("div",{className:"panel-grid",children:Array.from({length:8}).map((a,d)=>(0,b.jsx)(c.Skeleton,{className:"h-36 w-full"},d))})]})}a.s(["default",()=>d])}];
+
+//# sourceMappingURL=apps_frontend_2aac4ee3._.js.map

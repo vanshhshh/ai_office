@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/agents/layout,_N_T_/agents/product/layout,_N_T_/agents/product/page,_N_T_/agents/product"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/agents/product/__PAGE__",
+    "/agents/product",
+    "/agents",
+    "/_index",
+    "/_head"
+  ]
+}

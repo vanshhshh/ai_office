@@ -1,0 +1,21 @@
+{
+  "name": "ai-office-os",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.12.1",
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "node scripts/dev-with-env.cjs",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "phase7:autonomous": "tsx scripts/cron-jobs/phase-7-enterprise-autonomy-cycle.ts",
+    "autonomy:supervisor": "tsx scripts/cron-jobs/autonomy-supervisor.ts",
+    "prompt:weekly-auto-upgrade": "tsx scripts/cron-jobs/weekly-prompt-auto-upgrade.ts",
+    "smoke:live-tenant": "tsx scripts/cron-jobs/live-tenant-smoke-test.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.2",
+    "@types/node": "^22.13.10"
+  }
+}

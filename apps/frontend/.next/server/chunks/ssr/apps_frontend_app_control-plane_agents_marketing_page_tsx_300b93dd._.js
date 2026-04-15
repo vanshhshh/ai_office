@@ -1,0 +1,3 @@
+module.exports=[88032,a=>{"use strict";var b=a.i(2537),c=a.i(90402),d=a.i(97501),e=a.i(58577);async function f(){let a=await (0,e.loadAgentsForGroup)("marketing");return(0,b.jsxs)("div",{className:"space-y-4 pb-8",children:[(0,b.jsx)(d.PageTitle,{title:"Marketing and Growth Engine",subtitle:"Content, paid acquisition, and search optimization performance."}),(0,b.jsx)(c.AgentGroupPanel,{title:"Marketing",subtitle:"Content, paid acquisition, and search optimization performance.",agents:a})]})}a.s(["default",()=>f,"metadata",0,{title:"Marketing Agents"}])}];
+
+//# sourceMappingURL=apps_frontend_app_control-plane_agents_marketing_page_tsx_300b93dd._.js.map

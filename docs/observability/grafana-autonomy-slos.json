@@ -1,0 +1,167 @@
+{
+  "uid": "ai-office-autonomy-slo",
+  "title": "AI Office OS - Autonomy SLOs",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "30s",
+  "time": {
+    "from": "now-6h",
+    "to": "now"
+  },
+  "tags": [
+    "ai-office-os",
+    "autonomy",
+    "slo"
+  ],
+  "timezone": "browser",
+  "panels": [
+    {
+      "id": 1,
+      "type": "timeseries",
+      "title": "Action Success Rate",
+      "targets": [
+        {
+          "expr": "action_success_rate{tenant_id=~\"$tenant\",workspace_id=~\"$workspace\"}",
+          "legendFormat": "{{tenant_id}}/{{workspace_id}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percentunit",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              { "color": "red", "value": null },
+              { "color": "orange", "value": 0.9 },
+              { "color": "green", "value": 0.95 }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 0 }
+    },
+    {
+      "id": 2,
+      "type": "timeseries",
+      "title": "Fallback Rate",
+      "targets": [
+        {
+          "expr": "fallback_rate{tenant_id=~\"$tenant\",workspace_id=~\"$workspace\"}",
+          "legendFormat": "{{tenant_id}}/{{workspace_id}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percentunit",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              { "color": "green", "value": null },
+              { "color": "orange", "value": 0.1 },
+              { "color": "red", "value": 0.2 }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 0 }
+    },
+    {
+      "id": 3,
+      "type": "timeseries",
+      "title": "Error Rate",
+      "targets": [
+        {
+          "expr": "error_rate{tenant_id=~\"$tenant\",workspace_id=~\"$workspace\"}",
+          "legendFormat": "{{tenant_id}}/{{workspace_id}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percentunit",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              { "color": "green", "value": null },
+              { "color": "orange", "value": 0.1 },
+              { "color": "red", "value": 0.15 }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 8 }
+    },
+    {
+      "id": 4,
+      "type": "timeseries",
+      "title": "Mean Cycle Time (s)",
+      "targets": [
+        {
+          "expr": "mean_cycle_time_seconds{tenant_id=~\"$tenant\",workspace_id=~\"$workspace\"}",
+          "legendFormat": "{{tenant_id}}/{{workspace_id}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "s",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              { "color": "green", "value": null },
+              { "color": "orange", "value": 240 },
+              { "color": "red", "value": 300 }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 8 }
+    },
+    {
+      "id": 5,
+      "type": "timeseries",
+      "title": "Cost Spend",
+      "targets": [
+        {
+          "expr": "sum by (tenant_id, workspace_id) (rate(cost_spend_sum{tenant_id=~\"$tenant\",workspace_id=~\"$workspace\"}[5m]))",
+          "legendFormat": "{{tenant_id}}/{{workspace_id}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "currencyUSD"
+        },
+        "overrides": []
+      },
+      "gridPos": { "h": 8, "w": 24, "x": 0, "y": 16 }
+    }
+  ],
+  "templating": {
+    "list": [
+      {
+        "name": "tenant",
+        "type": "query",
+        "query": "label_values(action_success_rate, tenant_id)",
+        "current": {
+          "text": "All",
+          "value": ".*"
+        },
+        "includeAll": true,
+        "allValue": ".*"
+      },
+      {
+        "name": "workspace",
+        "type": "query",
+        "query": "label_values(action_success_rate{tenant_id=~\"$tenant\"}, workspace_id)",
+        "current": {
+          "text": "All",
+          "value": ".*"
+        },
+        "includeAll": true,
+        "allValue": ".*"
+      }
+    ]
+  }
+}

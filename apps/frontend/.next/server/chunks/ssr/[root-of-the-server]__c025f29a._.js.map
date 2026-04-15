@@ -1,0 +1,1 @@
+{"version":3,"sources":["../../../../../../apps/frontend/app/agents/ai-core/page.tsx"],"sourcesContent":["export default function Page(): string {\n  return 'ai-core agents route placeholder';\n}"],"names":[],"mappings":"0XAAe,SAAS,IACtB,MAAO,kCACT"}

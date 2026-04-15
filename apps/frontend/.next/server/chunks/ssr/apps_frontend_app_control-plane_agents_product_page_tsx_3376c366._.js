@@ -1,0 +1,3 @@
+module.exports=[6248,a=>{"use strict";var b=a.i(2537),c=a.i(90402),d=a.i(97501),e=a.i(58577);async function f(){let a=await (0,e.loadAgentsForGroup)("product");return(0,b.jsxs)("div",{className:"space-y-4 pb-8",children:[(0,b.jsx)(d.PageTitle,{title:"Product and Development Engine",subtitle:"Delivery throughput, reliability, and release safety controls."}),(0,b.jsx)(c.AgentGroupPanel,{title:"Product",subtitle:"Delivery throughput, reliability, and release safety controls.",agents:a})]})}a.s(["default",()=>f,"metadata",0,{title:"Product Agents"}])}];
+
+//# sourceMappingURL=apps_frontend_app_control-plane_agents_product_page_tsx_3376c366._.js.map

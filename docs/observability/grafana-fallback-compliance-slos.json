@@ -1,0 +1,139 @@
+{
+  "__inputs": [],
+  "__requires": [],
+  "title": "AI Office OS - Fallback Compliance SLOs",
+  "timezone": "browser",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "30s",
+  "templating": {
+    "list": [
+      {
+        "name": "tenant",
+        "type": "textbox",
+        "label": "Tenant",
+        "query": "tenant-.*",
+        "current": {
+          "text": "tenant-.*",
+          "value": "tenant-.*"
+        }
+      },
+      {
+        "name": "workspace",
+        "type": "textbox",
+        "label": "Workspace",
+        "query": "workspace-.*",
+        "current": {
+          "text": "workspace-.*",
+          "value": "workspace-.*"
+        }
+      }
+    ]
+  },
+  "panels": [
+    {
+      "id": 1,
+      "type": "timeseries",
+      "title": "Fallback Rate",
+      "targets": [
+        {
+          "expr": "fallback_rate{tenant_id=~\"$tenant\",workspace_id=~\"$workspace\"}",
+          "legendFormat": "fallback_rate"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percentunit",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              { "color": "green", "value": null },
+              { "color": "orange", "value": 0.1 },
+              { "color": "red", "value": 0.2 }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 0 }
+    },
+    {
+      "id": 2,
+      "type": "timeseries",
+      "title": "Recovery Time (Minutes)",
+      "targets": [
+        {
+          "expr": "recovery_time_minutes{tenant_id=~\"$tenant\",workspace_id=~\"$workspace\"}",
+          "legendFormat": "recovery_time_minutes"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "m",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              { "color": "green", "value": null },
+              { "color": "orange", "value": 15 },
+              { "color": "red", "value": 30 }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 0 }
+    },
+    {
+      "id": 3,
+      "type": "timeseries",
+      "title": "Critical Connection Uptime %",
+      "targets": [
+        {
+          "expr": "critical_connection_uptime_pct{tenant_id=~\"$tenant\",workspace_id=~\"$workspace\"}",
+          "legendFormat": "critical_connection_uptime_pct"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percent",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              { "color": "red", "value": null },
+              { "color": "orange", "value": 95 },
+              { "color": "green", "value": 99 }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 8 }
+    },
+    {
+      "id": 4,
+      "type": "timeseries",
+      "title": "Error Rate",
+      "targets": [
+        {
+          "expr": "error_rate{tenant_id=~\"$tenant\",workspace_id=~\"$workspace\"}",
+          "legendFormat": "error_rate"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percentunit",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              { "color": "green", "value": null },
+              { "color": "orange", "value": 0.1 },
+              { "color": "red", "value": 0.15 }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 8 }
+    }
+  ]
+}

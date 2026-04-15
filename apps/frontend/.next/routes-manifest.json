@@ -1,0 +1,470 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [
+      {
+        "source": "/control-plane/cycle-viewer",
+        "destination": "/control-plane/(.)cycle-viewer",
+        "has": [
+          {
+            "type": "header",
+            "key": "next-url",
+            "value": "/control\\-plane(?:/.*)?"
+          }
+        ],
+        "regex": "^/control-plane/cycle-viewer(?:/)?$"
+      }
+    ],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/api/v1/execution/jobs/[jobId]",
+      "regex": "^/api/v1/execution/jobs/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPjobId": "nxtPjobId"
+      },
+      "namedRegex": "^/api/v1/execution/jobs/(?<nxtPjobId>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/v1/execution/jobs/[jobId]/stream",
+      "regex": "^/api/v1/execution/jobs/([^/]+?)/stream(?:/)?$",
+      "routeKeys": {
+        "nxtPjobId": "nxtPjobId"
+      },
+      "namedRegex": "^/api/v1/execution/jobs/(?<nxtPjobId>[^/]+?)/stream(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/agents",
+      "regex": "^/agents(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/agents(?:/)?$"
+    },
+    {
+      "page": "/agents/ai-core",
+      "regex": "^/agents/ai\\-core(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/agents/ai\\-core(?:/)?$"
+    },
+    {
+      "page": "/agents/executive",
+      "regex": "^/agents/executive(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/agents/executive(?:/)?$"
+    },
+    {
+      "page": "/agents/marketing",
+      "regex": "^/agents/marketing(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/agents/marketing(?:/)?$"
+    },
+    {
+      "page": "/agents/product",
+      "regex": "^/agents/product(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/agents/product(?:/)?$"
+    },
+    {
+      "page": "/agents/revenue",
+      "regex": "^/agents/revenue(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/agents/revenue(?:/)?$"
+    },
+    {
+      "page": "/analytics",
+      "regex": "^/analytics(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/analytics(?:/)?$"
+    },
+    {
+      "page": "/api/v1/agents",
+      "regex": "^/api/v1/agents(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/agents(?:/)?$"
+    },
+    {
+      "page": "/api/v1/audit/events",
+      "regex": "^/api/v1/audit/events(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/audit/events(?:/)?$"
+    },
+    {
+      "page": "/api/v1/auth/login",
+      "regex": "^/api/v1/auth/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/auth/login(?:/)?$"
+    },
+    {
+      "page": "/api/v1/auth/logout",
+      "regex": "^/api/v1/auth/logout(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/auth/logout(?:/)?$"
+    },
+    {
+      "page": "/api/v1/auth/session",
+      "regex": "^/api/v1/auth/session(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/auth/session(?:/)?$"
+    },
+    {
+      "page": "/api/v1/auth/signup",
+      "regex": "^/api/v1/auth/signup(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/auth/signup(?:/)?$"
+    },
+    {
+      "page": "/api/v1/autonomy",
+      "regex": "^/api/v1/autonomy(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/autonomy(?:/)?$"
+    },
+    {
+      "page": "/api/v1/billing/portal-session",
+      "regex": "^/api/v1/billing/portal\\-session(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/billing/portal\\-session(?:/)?$"
+    },
+    {
+      "page": "/api/v1/billing/usage",
+      "regex": "^/api/v1/billing/usage(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/billing/usage(?:/)?$"
+    },
+    {
+      "page": "/api/v1/budgets",
+      "regex": "^/api/v1/budgets(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/budgets(?:/)?$"
+    },
+    {
+      "page": "/api/v1/dashboard",
+      "regex": "^/api/v1/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/dashboard(?:/)?$"
+    },
+    {
+      "page": "/api/v1/execution/jobs",
+      "regex": "^/api/v1/execution/jobs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/execution/jobs(?:/)?$"
+    },
+    {
+      "page": "/api/v1/goals",
+      "regex": "^/api/v1/goals(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/goals(?:/)?$"
+    },
+    {
+      "page": "/api/v1/integrations/available-toolkits",
+      "regex": "^/api/v1/integrations/available\\-toolkits(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/integrations/available\\-toolkits(?:/)?$"
+    },
+    {
+      "page": "/api/v1/integrations/callback",
+      "regex": "^/api/v1/integrations/callback(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/integrations/callback(?:/)?$"
+    },
+    {
+      "page": "/api/v1/integrations/custom-api-keys",
+      "regex": "^/api/v1/integrations/custom\\-api\\-keys(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/integrations/custom\\-api\\-keys(?:/)?$"
+    },
+    {
+      "page": "/api/v1/integrations/disconnect",
+      "regex": "^/api/v1/integrations/disconnect(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/integrations/disconnect(?:/)?$"
+    },
+    {
+      "page": "/api/v1/integrations/fallback-slo",
+      "regex": "^/api/v1/integrations/fallback\\-slo(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/integrations/fallback\\-slo(?:/)?$"
+    },
+    {
+      "page": "/api/v1/integrations/initiate-connect",
+      "regex": "^/api/v1/integrations/initiate\\-connect(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/integrations/initiate\\-connect(?:/)?$"
+    },
+    {
+      "page": "/api/v1/integrations/mcp-export",
+      "regex": "^/api/v1/integrations/mcp\\-export(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/integrations/mcp\\-export(?:/)?$"
+    },
+    {
+      "page": "/api/v1/integrations/my-connections",
+      "regex": "^/api/v1/integrations/my\\-connections(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/integrations/my\\-connections(?:/)?$"
+    },
+    {
+      "page": "/api/v1/integrations/overview",
+      "regex": "^/api/v1/integrations/overview(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/integrations/overview(?:/)?$"
+    },
+    {
+      "page": "/api/v1/integrations/reconnect",
+      "regex": "^/api/v1/integrations/reconnect(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/integrations/reconnect(?:/)?$"
+    },
+    {
+      "page": "/api/v1/marketplace/agents",
+      "regex": "^/api/v1/marketplace/agents(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/marketplace/agents(?:/)?$"
+    },
+    {
+      "page": "/api/v1/marketplace/selection",
+      "regex": "^/api/v1/marketplace/selection(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/marketplace/selection(?:/)?$"
+    },
+    {
+      "page": "/api/v1/settings/toolkit-criticality",
+      "regex": "^/api/v1/settings/toolkit\\-criticality(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/settings/toolkit\\-criticality(?:/)?$"
+    },
+    {
+      "page": "/api/v1/settings/toolkit-criticality/upsert",
+      "regex": "^/api/v1/settings/toolkit\\-criticality/upsert(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/settings/toolkit\\-criticality/upsert(?:/)?$"
+    },
+    {
+      "page": "/api/v1/workspace/agents",
+      "regex": "^/api/v1/workspace/agents(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/workspace/agents(?:/)?$"
+    },
+    {
+      "page": "/api/v1/workspace/status",
+      "regex": "^/api/v1/workspace/status(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/v1/workspace/status(?:/)?$"
+    },
+    {
+      "page": "/auth",
+      "regex": "^/auth(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth(?:/)?$"
+    },
+    {
+      "page": "/autonomy-control",
+      "regex": "^/autonomy\\-control(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/autonomy\\-control(?:/)?$"
+    },
+    {
+      "page": "/control-plane",
+      "regex": "^/control\\-plane(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane(?:/)?$"
+    },
+    {
+      "page": "/control-plane/(.)cycle-viewer",
+      "regex": "^/control\\-plane/\\(\\.\\)cycle\\-viewer(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/\\(\\.\\)cycle\\-viewer(?:/)?$"
+    },
+    {
+      "page": "/control-plane/agents",
+      "regex": "^/control\\-plane/agents(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/agents(?:/)?$"
+    },
+    {
+      "page": "/control-plane/agents/ai-core",
+      "regex": "^/control\\-plane/agents/ai\\-core(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/agents/ai\\-core(?:/)?$"
+    },
+    {
+      "page": "/control-plane/agents/executive",
+      "regex": "^/control\\-plane/agents/executive(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/agents/executive(?:/)?$"
+    },
+    {
+      "page": "/control-plane/agents/marketing",
+      "regex": "^/control\\-plane/agents/marketing(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/agents/marketing(?:/)?$"
+    },
+    {
+      "page": "/control-plane/agents/product",
+      "regex": "^/control\\-plane/agents/product(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/agents/product(?:/)?$"
+    },
+    {
+      "page": "/control-plane/agents/revenue",
+      "regex": "^/control\\-plane/agents/revenue(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/agents/revenue(?:/)?$"
+    },
+    {
+      "page": "/control-plane/analytics",
+      "regex": "^/control\\-plane/analytics(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/analytics(?:/)?$"
+    },
+    {
+      "page": "/control-plane/autonomy-control",
+      "regex": "^/control\\-plane/autonomy\\-control(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/autonomy\\-control(?:/)?$"
+    },
+    {
+      "page": "/control-plane/autonomy-levels",
+      "regex": "^/control\\-plane/autonomy\\-levels(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/autonomy\\-levels(?:/)?$"
+    },
+    {
+      "page": "/control-plane/billing",
+      "regex": "^/control\\-plane/billing(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/billing(?:/)?$"
+    },
+    {
+      "page": "/control-plane/budget-controls",
+      "regex": "^/control\\-plane/budget\\-controls(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/budget\\-controls(?:/)?$"
+    },
+    {
+      "page": "/control-plane/cycle-viewer",
+      "regex": "^/control\\-plane/cycle\\-viewer(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/cycle\\-viewer(?:/)?$"
+    },
+    {
+      "page": "/control-plane/dashboard",
+      "regex": "^/control\\-plane/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/dashboard(?:/)?$"
+    },
+    {
+      "page": "/control-plane/goals-kpis",
+      "regex": "^/control\\-plane/goals\\-kpis(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/goals\\-kpis(?:/)?$"
+    },
+    {
+      "page": "/control-plane/integrations",
+      "regex": "^/control\\-plane/integrations(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/integrations(?:/)?$"
+    },
+    {
+      "page": "/control-plane/integrations/callback",
+      "regex": "^/control\\-plane/integrations/callback(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/integrations/callback(?:/)?$"
+    },
+    {
+      "page": "/control-plane/integrations-overview",
+      "regex": "^/control\\-plane/integrations\\-overview(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/integrations\\-overview(?:/)?$"
+    },
+    {
+      "page": "/control-plane/logs-audit",
+      "regex": "^/control\\-plane/logs\\-audit(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/logs\\-audit(?:/)?$"
+    },
+    {
+      "page": "/control-plane/memory-explorer",
+      "regex": "^/control\\-plane/memory\\-explorer(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/control\\-plane/memory\\-explorer(?:/)?$"
+    },
+    {
+      "page": "/dashboard",
+      "regex": "^/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard(?:/)?$"
+    },
+    {
+      "page": "/marketplace",
+      "regex": "^/marketplace(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/marketplace(?:/)?$"
+    },
+    {
+      "page": "/onboarding",
+      "regex": "^/onboarding(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/onboarding(?:/)?$"
+    },
+    {
+      "page": "/settings",
+      "regex": "^/settings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/settings(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

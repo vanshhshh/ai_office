@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/agents/layout,_N_T_/agents/marketing/layout,_N_T_/agents/marketing/page,_N_T_/agents/marketing"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/agents/marketing/__PAGE__",
+    "/agents/marketing",
+    "/agents",
+    "/_index",
+    "/_head"
+  ]
+}

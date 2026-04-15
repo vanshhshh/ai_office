@@ -1,0 +1,15 @@
+version: "3.9"
+services:
+  orchestrator:
+    image: node:20-alpine
+    command: ["node", "-e", "console.log('orchestrator placeholder')"]
+
+  integrations-core:
+    image: node:20-alpine
+    working_dir: /workspace
+    volumes:
+      - ./:/workspace
+    environment:
+      - COMPOSIO_API_KEY=${COMPOSIO_API_KEY}
+      - GATEWAY_AUTH_SECRET=${GATEWAY_AUTH_SECRET}
+    command: ["sh", "-lc", "corepack enable pnpm && pnpm --filter @services/integrations-core dev"]

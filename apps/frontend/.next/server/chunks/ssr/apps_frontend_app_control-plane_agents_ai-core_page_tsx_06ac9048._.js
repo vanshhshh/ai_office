@@ -1,0 +1,3 @@
+module.exports=[58416,a=>{"use strict";var b=a.i(2537),c=a.i(90402),d=a.i(97501),e=a.i(58577);async function f(){let a=await (0,e.loadAgentsForGroup)("ai-core");return(0,b.jsxs)("div",{className:"space-y-4 pb-8",children:[(0,b.jsx)(d.PageTitle,{title:"AI Engineering Core",subtitle:"Model, prompt, and orchestration intelligence control surface."}),(0,b.jsx)(c.AgentGroupPanel,{title:"AI Core",subtitle:"Model, prompt, and orchestration intelligence control surface.",agents:a})]})}a.s(["default",()=>f,"metadata",0,{title:"AI Core Agents"}])}];
+
+//# sourceMappingURL=apps_frontend_app_control-plane_agents_ai-core_page_tsx_06ac9048._.js.map

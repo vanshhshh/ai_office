@@ -1,0 +1,3 @@
+module.exports=[93695,(a,b,c)=>{b.exports=a.x("next/dist/shared/lib/no-fallback-error.external.js",()=>require("next/dist/shared/lib/no-fallback-error.external.js"))},57548,a=>{a.n(a.i(38959))},89984,a=>{a.n(a.i(97001))},13296,a=>{a.n(a.i(31002))},82532,a=>{a.n(a.i(95718))},5626,a=>{a.n(a.i(87283))},21663,a=>{a.n(a.i(82058))},94633,a=>{a.n(a.i(17886))},70382,a=>{"use strict";function b(){return"ai-core agents route placeholder"}a.s(["default",()=>b])}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__c025f29a._.js.map

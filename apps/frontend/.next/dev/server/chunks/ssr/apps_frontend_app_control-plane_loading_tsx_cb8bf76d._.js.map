@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/VANSH/Desktop/stuly%20ai%20office/apps/frontend/app/control-plane/loading.tsx"],"sourcesContent":["import { Skeleton } from '../../components/ui/skeleton';\n\nexport default function ControlPlaneLoading(): JSX.Element {\n  return (\n    <div className=\"space-y-4 py-4\">\n      <Skeleton className=\"h-10 w-72\" />\n      <div className=\"panel-grid\">\n        {Array.from({ length: 8 }).map((_, index) => (\n          <Skeleton key={index} className=\"h-32 w-full\" />\n        ))}\n      </div>\n    </div>\n  );\n}"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACtB,qBACE,ubAAC;QAAI,WAAU;;0BACb,ubAAC,6JAAQ;gBAAC,WAAU;;;;;;0BACpB,ubAAC;gBAAI,WAAU;0BACZ,MAAM,IAAI,CAAC;oBAAE,QAAQ;gBAAE,GAAG,GAAG,CAAC,CAAC,GAAG,sBACjC,ubAAC,6JAAQ;wBAAa,WAAU;uBAAjB;;;;;;;;;;;;;;;;AAKzB"}}]
+}

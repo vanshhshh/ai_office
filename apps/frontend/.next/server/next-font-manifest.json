@@ -1,0 +1,151 @@
+{
+  "app": {
+    "[project]/apps/frontend/app/_not-found/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/agents/ai-core/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/agents/executive/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/agents/marketing/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/agents/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/agents/product/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/agents/revenue/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/analytics/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/auth/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/autonomy-control/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/@modal/(.)cycle-viewer/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/agents/ai-core/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/agents/executive/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/agents/marketing/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/agents/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/agents/product/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/agents/revenue/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/analytics/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/autonomy-control/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/autonomy-levels/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/billing/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/budget-controls/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/cycle-viewer/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/dashboard/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/goals-kpis/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/integrations-overview/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/integrations/callback/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/integrations/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/logs-audit/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/memory-explorer/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/control-plane/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/dashboard/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/marketplace/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/onboarding/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ],
+    "[project]/apps/frontend/app/settings/page": [
+      "static/media/fba5a26ea33df6a3-s.p.1bbdebe6.woff2",
+      "static/media/c41ca59f1c34ba31-s.p.e20f337c.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

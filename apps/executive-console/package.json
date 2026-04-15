@@ -1,0 +1,16 @@
+{
+  "name": "@apps/executive-console",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/main.ts",
+    "build": "tsc -p tsconfig.json",
+    "test": "tsx tests/console.test.ts",
+    "lint": "echo \"No lint config yet\""
+  },
+  "devDependencies": {
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.3"
+  }
+}

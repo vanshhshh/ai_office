@@ -1,0 +1,3 @@
+module.exports=[18439,a=>{"use strict";var b=a.i(2537),c=a.i(83930);function d(){return(0,b.jsxs)("div",{className:"space-y-4 py-4",children:[(0,b.jsx)(c.Skeleton,{className:"h-10 w-72"}),(0,b.jsx)("div",{className:"panel-grid",children:Array.from({length:8}).map((a,d)=>(0,b.jsx)(c.Skeleton,{className:"h-32 w-full"},d))})]})}a.s(["default",()=>d])}];
+
+//# sourceMappingURL=apps_frontend_app_control-plane_loading_tsx_cb8bf76d._.js.map

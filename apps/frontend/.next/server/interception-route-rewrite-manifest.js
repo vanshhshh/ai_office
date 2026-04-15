@@ -1,0 +1,1 @@
+self.__INTERCEPTION_ROUTE_REWRITE_MANIFEST="[{\"source\":\"/control-plane/cycle-viewer\",\"destination\":\"/control-plane/(.)cycle-viewer\",\"has\":[{\"type\":\"header\",\"key\":\"next-url\",\"value\":\"/control\\\\-plane(?:/.*)?\"}],\"regex\":\"^/control\\\\-plane/cycle\\\\-viewer(?:/)?$\"}]";

@@ -1,0 +1,7 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/v1/autonomy/route.js")
+R.c("server/chunks/[root-of-the-server]__ca4d0e54._.js")
+R.c("server/chunks/[root-of-the-server]__0c90faf3._.js")
+R.c("server/chunks/[root-of-the-server]__492cd805._.js")
+R.c("server/chunks/apps_frontend__next-internal_server_app_api_v1_autonomy_route_actions_207621ee.js")
+R.m(28098)
+module.exports=R.m(28098).exports
