@@ -1,4 +1,12 @@
-﻿# AI Office OS
+<div align="center">
+<img src="https://raw.githubusercontent.com/vanshhshh/vanshhshh/main/assets/ai_office.svg" width="70%" alt="AI Office OS"/>
+</div>
+
+![Conceptual architecture](docs/portfolio-architecture.svg)
+
+*Experimental architecture; not a claim of production readiness.*
+
+# AI Office OS
 
 Enterprise-ready monorepo scaffold for a fully autonomous multi-agent AI organization.
 
